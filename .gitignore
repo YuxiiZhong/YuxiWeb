@@ -1,0 +1,26 @@
+# System files
+.DS_Store
+Thumbs.db
+
+# Editor settings
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+
+# Dependency folders, in case tooling is added later
+node_modules/
+
+# Python virtual environments, in case tooling is added later
+.venv/
+venv/
+env/
+
+# Build output, in case static tooling is added later
+dist/
+build/
