@@ -1,4 +1,4 @@
-# Personal Academic Homepage
+# YuxiWeb Academic Homepage
 
 A simple static academic homepage built with HTML, CSS, and JavaScript. It is designed for GitHub Pages and does not require React, Vue, Next.js, a backend, or a database.
 
@@ -29,11 +29,20 @@ assets/cv.pdf
 
 ## Deploy to GitHub Pages
 
-1. Create a GitHub repository.
-2. Put these files in the repository root.
-3. Commit and push to GitHub.
-4. In the repository settings, open **Pages**.
-5. Set the source to your default branch and the root folder.
-6. Save. GitHub will publish the site after a short build step.
+Repository: `https://github.com/YuxiiZhong/YuxiWeb`
+
+1. Put these files in the repository root.
+2. Commit and push to the `main` branch.
+3. In the repository settings, open **Pages**.
+4. Set **Source** to **Deploy from a branch**.
+5. Set **Branch** to `main`.
+6. Set **Folder** to `/ (root)`.
+7. Save. GitHub will publish the site after a short build step.
 
 Because `index.html` is in the root directory, this site works directly with GitHub Pages.
+
+After deployment, the project site should be available at:
+
+```text
+https://yuxiizhong.github.io/YuxiWeb/
+```
